@@ -1,3 +1,10 @@
 (program $ this is a lisp
-  (print "hello, world!") (print 69420) (print "this is a test" (balls))
-)
+  (print "hello, world!") (print 69.420) (print "this is a test" (balls) "contract")
+  (print (print (print (quote "ligma") ) ) ) )
+
+
+
+(print "hey")
+
+(print "ligma" "balls")
+(print "balls")

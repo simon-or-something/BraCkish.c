@@ -1,3 +1,14 @@
-.aux/**
+# build files
+.build/**
+compile_flags.txt
+# temp files
 /**/*~
+
+# output
+brackish
 firstlisp
+
+# emacs org mode preview export
+*.html
+# a place where i dump useful but unused code
+src/dump.c
