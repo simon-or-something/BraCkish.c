@@ -1,10 +1,26 @@
-(program $ this is a lisp
+(macro (%a , %b) (%a (%b _)) )
+(macro (%a ~ %b) (%b %a _))
+;; i dont want to bind myself to this syntax tbh
+;;# %a , %b -> (%a (%b _))
+;;# %a ~ %b -> (%b %a _)
+
+(program ;; this is a lisp
   (print "hello, world!") (print 69.420) (print "this is a test" (balls) "contract")
-  (print (print (print (quote "ligma") ) ) ) )
+  (print (print (print (quote "ligma") ) ) )
+  (print , (* _ 2) 69420) ;; should print "138840"
+  (defloc deez {] ## "hello" ## "world" ## "balls" ## "ligma" #>)
+  (define f(s, t, u, v) (
+                         (print s)
+                         (print t)
+                         (print u)
+                         (print v)
+                         )
+          )
+  (f deez) ;; should print "hello" \\ "world" \\ "balls" \\ "ligma"
+  )
 
-
-
-(print "hey")
+(defloc x 69420)
+(print x)
 
 (print "ligma" "balls")
 (print "balls")

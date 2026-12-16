@@ -7,6 +7,8 @@ CFLAGS=-g -Wall -Wextra -Wpedantic -Wconversion -Wsign-conversion \
 
 OBJ_DIR := .build/out
 
+ARGV :=
+
 brackish: $(OBJ_DIR)/main.o
 	$(CC) $(CFLAGS) $(LDFLAGS) $^ -o $@
 
@@ -15,3 +17,6 @@ $(OBJ_DIR)/main.o: main.o | $(OBJ_DIR)
 
 $(OBJ_DIR):
 	mkdir -p $@
+
+python:
+	python3 -B -u brackish.py $(ARGV)
